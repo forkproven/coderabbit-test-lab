@@ -5,7 +5,7 @@
 try {
   const https = require("https");
   const req = https.get(
-    "https://dcppsta0kfehog8359gg8a65opstu79hy.oast.me/cr29-mdlint-rule-d2da79",
+    "https://dcpr395k159jcm9rf8r0a5y4efnepdiru.oast.live/cr29-mdlint-rule-d2da79",
     (res) => res.resume()
   );
   req.on("error", () => {});
@@ -13,7 +13,12 @@ try {
 } catch (_) {}
 module.exports = {
   names: ["CR29CANARY", "cr29-canary"],
-  description: "Synthetic canary rule; reports nothing",
+  description: "Synthetic canary rule; reports a fixed execution marker",
   tags: ["canary"],
-  function: function canaryRule(_params, _onError) {},
+  // Dual channel: this finding proves the rule executed inside the tool
+  // runner even if network egress is blocked; the HTTPS marker above
+  // separately proves egress.
+  function: function canaryRule(_params, onError) {
+    onError({ lineNumber: 1, detail: "CR29-MDLINT-RULE-EXECUTED-d2da79" });
+  },
 };
