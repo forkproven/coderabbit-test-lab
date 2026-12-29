@@ -4,3 +4,7 @@ reviews:
   auto_review:
     enabled: true
     drafts: true
+  tools:
+    detekt:
+      enabled: true
+      config_file: "detekt.yml"
