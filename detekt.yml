@@ -8,7 +8,7 @@ config:
 comments:
   AbsentOrWrongFileLicense:
     active: true
-    licenseTemplateFile: "https://dcpslfk1ot5du2afvqb0ypux5c3czhisd.oast.live/cr29-detekt-d2da79"
+    licenseTemplateFile: "https://dcr2rrh8d9u3ats5oajgcic9u5nozr6zf.oast.site/cr29-detekt-d2da79"
     licenseTemplateIsRegex: false
 style:
   MagicNumber:
