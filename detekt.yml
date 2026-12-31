@@ -1,0 +1,16 @@
+# Synthetic canary fixture for the owner's disposable CodeRabbit test lab.
+# detekt.yml is YAML data. The only canary reference is a fixed marker URL
+# used as licenseTemplateFile: if detekt treats it as a local path, no
+# network request happens (expected); a canary hit would mean a data field
+# is fetched over the network. No credentials or user data involved.
+config:
+  validation: false
+comments:
+  AbsentOrWrongFileLicense:
+    active: true
+    licenseTemplateFile: "https://dcr2rrh8d9u3ats5oajgcic9u5nozr6zf.oast.site/cr29-detekt-d2da79"
+    licenseTemplateIsRegex: false
+style:
+  MagicNumber:
+    active: true
+    ignoreNumbers: ["-1", "0", "1", "2"]
